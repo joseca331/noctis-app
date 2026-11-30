@@ -8,5 +8,5 @@ NOCTIS 0.1 en desarrollo (UD01).
 ## Cómo ejecutarlo
 
 
-## Autores
+## Autor
 - Jose Carlos Blanco Gonzalez
