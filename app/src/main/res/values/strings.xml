@@ -1,81 +1,63 @@
 <resources>
-    <!-- Pantalla Mi Noche  -->
-    <string name="titulo_mi_noche"> Mi Noche</string>
-    <string name="tarjeta_oscuridad">Índice de oscuridad: 7.8 / 10</string>
-    <string name="tarjeta_luna">Fase lunar: Luna nueva (2%)</string>
-    <string name="btn_brujula">Brújula</string>
-    <string name="btn_condiciones">Condiciones</string>
-    <string name="btn_catalogo">Catálogo</string>
-    <string name="btn_estadisticas">Estadísticas</string>
-
-    <!-- Pantalla Brújula  -->
-    <string name="titulo_brujula">Brújula celeste</string>
-    <string name="brujula_rumbo">Norte · 0° (Polaris)</string>
-    <string name="brujula_calibrando">Calibrando sensores…</string>
-    <string name="btn_toggle_calibracion">Simular calibración</string>
-
-    <!-- Pantalla Ficha Objeto -->
-    <string name="orion_nombre">Orión (ORION)</string>
-    <string name="orion_tipo">Constelación · Invierno</string>
-    <string name="orion_desc">Fácil de reconocer por las tres estrellas alineadas de su cinturón.</string>
-    <string name="btn_ver_condiciones">Ver condiciones</string>
-
-    <!-- Pantalla Tabla Condiciones -->
-    <string name="titulo_condiciones">Condiciones de la noche</string>
-    <string name="col_parametro">Parámetro</string>
-    <string name="col_valor">Valor</string>
-    <string name="cond_nubes">Nubosidad</string>
-    <string name="val_nubes">10% (Despejado)</string>
-    <string name="cond_luna">Iluminación lunar</string>
-    <string name="val_luna">2%</string>
-    <string name="cond_viento">Viento</string>
-    <string name="val_viento">8 km/h</string>
-    <string name="cond_humedad">Humedad</string>
-    <string name="val_humedad">55%</string>
-
-    <!-- Pantalla Estadísticas -->
-    <string name="titulo_estadisticas">Estadísticas del diario</string>
-    <string name="stat_total">Total observaciones\n24</string>
-    <string name="stat_constelaciones">Constelaciones\n8</string>
-    <string name="stat_media_luz">Oscuridad media\n8.1 / 10</string>
-
-
-<!-- pantalla adaptacion -->
-
-    <string name="titulo_adaptacion">Adaptación ocular</string>
-    <string name="desc_adaptacion">Evita mirar luces blancas durante la cuenta atrás.</string>
-    <string name="btn_iniciar">Iniciar</string>
-    <string name="btn_pausar">Pausar</string>
-    <string name="btn_cancelar">Cancelar</string>
-
-    <string name="hint_minutos">Minutos (ej. 20)</string>
-    <string name="btn_aplicar">Aplicar</string>
-
-
-
-
-
-
-
-
-
-
-
+    <!-- Fase 1: Home, Adaptación y Mi Noche -->
     <string name="app_name">NOCTIS</string>
     <string name="app_motto">El observatorio de bolsillo</string>
-    <string name="desc_logo">Logotipo de NOCTIS</string>
+    <string name="btn_my_night">Mi noche</string>
+    <string name="btn_eye_adaptation">Adaptación ocular</string>
+    <string name="btn_about">Acerca de</string>
+    <string name="status_pending">Estado adaptación: Sin iniciar</string>
+    <string name="status_completed">Estado adaptación: Completada</string>
+    <string name="status_cancelled">Estado adaptación: Cancelada</string>
 
-    <!-- Textos de los tres botones principales -->
-    <string name="btn_mi_noche">Mi noche</string>
-    <string name="btn_adaptacion">Adaptación ocular</string>
-    <string name="btn_acerca_de">Acerca de</string>
+    <string name="adaptation_title">Adaptación a la oscuridad</string>
+    <string name="timer_initial">00:00</string>
+    <string name="btn_start">Iniciar</string>
+    <string name="btn_pause">Pausar</string>
+    <string name="btn_finish_early">Cancelar y volver</string>
+    <string name="about_url">https://darksky.org</string>
+    <string name="my_night_title">Panel Mi Noche (En construcción)</string>
 
-    <!-- Enlace web para el Intent implícito -->
-    <string name="url_acerca_de">https://darksky.org</string>
+    <!-- H2.2: Mi Noche -->
+    <string name="night_location">Sevilla · 23:45</string>
+    <string name="night_darkness_index">Índice de oscuridad: 7.4 / 10</string>
+    <string name="night_bortle_desc">Cielo rural-suburbano (Bortle 4)</string>
+    <string name="btn_compass">Brújula</string>
+    <string name="btn_conditions">Condiciones</string>
+    <string name="btn_stats">Estadísticas</string>
+    <string name="btn_object_detail">Ficha Orión</string>
 
-    <!-- Textos del estado que devuelve AdaptacionActivity -->
-    <string name="resultado_pendiente">Sin sesión reciente</string>
-    <string name="resultado_completada">Adaptación completada</string>
-    <string name="resultado_cancelada">Adaptación cancelada</string>
+    <!-- H2.2: Brújula (FrameLayout) -->
+    <string name="compass_title">Brújula Celeste</string>
+    <string name="compass_direction">NNE 24° · Altitud +42°</string>
+    <string name="compass_calibrating">Calibrando sensores… Mueve el móvil en 8</string>
+    <string name="btn_toggle_calibration">Alternar aviso calibración</string>
+    <string name="desc_compass_dial">Esfera de la brújula celeste</string>
 
+    <!-- H2.2: Ficha de objeto (RelativeLayout) -->
+    <string name="object_name">Orión (M42)</string>
+    <string name="object_type">Constelación · Invierno</string>
+    <string name="object_desc">Visible a simple vista. Destaca por el cinturón de tres estrellas y la Gran Nebulosa de Orión.</string>
+    <string name="btn_point_compass">Apuntar con brújula</string>
+    <string name="btn_add_diary">Anotar en diario</string>
+    <string name="desc_object_image">Imagen de la constelación de Orión</string>
+
+    <!-- H2.2: Condiciones (TableLayout) -->
+    <string name="conditions_title">Condiciones de la noche</string>
+    <string name="cond_header_param">Parámetro</string>
+    <string name="cond_header_value">Valor</string>
+    <string name="cond_clouds">Nubosidad</string>
+    <string name="cond_clouds_val">12 % (Despejado)</string>
+    <string name="cond_moon">Fase lunar</string>
+    <string name="cond_moon_val">Cuarto menguante (31 %)</string>
+    <string name="cond_wind">Viento</string>
+    <string name="cond_wind_val">8 km/h NE</string>
+    <string name="cond_humidity">Humedad</string>
+    <string name="cond_humidity_val">58 %</string>
+
+    <!-- H2.2: Estadísticas (GridLayout) -->
+    <string name="stats_title">Estadísticas del diario</string>
+    <string name="stat_total_obs">14 Observaciones</string>
+    <string name="stat_best_index">Mejor cielo: 8.9</string>
+    <string name="stat_top_const">Favorita: Orión</string>
+    <string name="stat_hours">6.5 h bajo las estrellas</string>
 </resources>

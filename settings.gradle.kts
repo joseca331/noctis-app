@@ -22,5 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "noctis-app"
+rootProject.name = "noctisAPP"
 include(":app")
+ 
