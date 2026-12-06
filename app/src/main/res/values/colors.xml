@@ -1,0 +1,6 @@
+<resources>
+    <color name="noctis_bg">#0B0D17</color>
+    <color name="noctis_primary">#3D5AFE</color>
+    <color name="noctis_text">#E0E6ED</color>
+    <color name="noctis_accent">#FF5252</color>
+</resources>
